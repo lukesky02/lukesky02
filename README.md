@@ -10,8 +10,8 @@
 
 ## 🙋 About Me
 
-Until 2026, I aimed to become a **full-stack developer**.
-With the rapid progress of AI, I'm now redefining the direction I want to grow in.
+Until 2026, I dreamed of becoming a **full-stack developer**.
+As AI redraws the map of software, I'm charting a new course, following my curiosity through **backend**, **security**, and the **mathematics** beneath them, toward the place where I can create the most value.
 
 <br>
 
