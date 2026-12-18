@@ -15,12 +15,6 @@ As AI redraws the map of software, I'm charting a new course, following my curio
 
 <br>
 
-## 🎯 Interests
-
-`Frontend` `Backend` `Game Development` `Security` `Mathematics`
-
-<br>
-
 ## 🎓 Education
 
 | Period | School | Major |
@@ -31,21 +25,11 @@ As AI redraws the map of software, I'm charting a new course, following my curio
 
 ## 🛠 Tech Stack
 
-**Main**
-
-<img src="https://skillicons.dev/icons?i=rust,js" />
-
-**Also**
-
-<img src="https://skillicons.dev/icons?i=ts,react" />
-
-**Available**
-
-<img src="https://skillicons.dev/icons?i=c,java" />
-
-**Improving**
-
-<img src="https://skillicons.dev/icons?i=python" />
+| | |
+| :--- | :--- |
+| **Main** | <img src="https://skillicons.dev/icons?i=rust,js,ts,react" height="36" /> |
+| **Available** | <img src="https://skillicons.dev/icons?i=c,java" height="36" /> |
+| **Improving** | <img src="https://skillicons.dev/icons?i=python,cpp,ruby" height="36" /> |
 
 <br>
 
